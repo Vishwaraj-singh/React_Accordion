@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #1A1A19;
+  color: white;
+  min-height: 100vh;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.Heading {
+  text-decoration: underline;
+  font-family: sans-serif;
+  letter-spacing: 0.1rem;
+  margin: 20px 0;
+}
+
+li {
+  width: 60%;
+  list-style: none;
+  margin-top: 20px;
+  background: rgba(45, 45, 45, 0.26);
+  border-radius: 3px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(7.8px);
+  -webkit-backdrop-filter: blur(7.8px);
+  border-left: 0.5px solid white;
+  padding: 0 15px;
+
+
+}
+
+.faq-grid {
+  padding: 6px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+button {
+  width: 80px;
+  padding: 10px;
+  background-color: rgb(130, 249, 179);
+  border-radius: 5px;
+  border: none;
+  transition: all 0.2s ease-in-out;
+}
+.close-btn{
+  background-color: rgb(252, 87, 87);
+  color: white;
+}
+button:hover{
+  cursor: pointer;
+  transform: scale(1.08);
+}
+
+.answer {
+  padding: 10px 12px;
+  margin: 2px;
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .Heading {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  li {
+    width: 90%;
+  }
+
+  .faq-grid {
+    padding: 8px 10px;
+  }
+
+  button {
+    width: 70px;
+    height: 35px;
+    font-size: 0.8rem;
+  }
+
+  .answer {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .Heading {
+    font-size: 1.2rem;
+  }
+
+  li {
+    width: 95%;
+  }
+
+  .faq-grid {
+    gap: 10px;
+  }
+
+  button {
+    width: 60px;
+  }
+}
